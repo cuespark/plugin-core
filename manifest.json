@@ -1,13 +1,13 @@
 {
   "key": "core",
   "name": "Core Handlers",
-  "version": "0.2.0-alpha.12",
+  "version": "0.2.0-alpha.13",
   "description": "Core action handlers, variables, collections, logs, and process triggers.",
   "icon": "ri:settings-3-line",
   "entry": "dist/index.js",
   "dependencies": [],
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-core/main/manifest.json",
-  "downloadUrl": "https://github.com/cuespark/plugin-core/releases/download/v0.2.0-alpha.12/plugin-core.zip",
-  "sha256": "5d2cebdff30ac6e9985ebc4d3311fc21d001571e1424d6bfb2024fc078753530"
+  "downloadUrl": "https://github.com/cuespark/plugin-core/releases/download/v0.2.0-alpha.13/plugin-core.zip",
+  "sha256": "8deed186f1c035ffc8c03abac343dc443929673d54a1f97f9ed7d7a33452ec19"
 }
